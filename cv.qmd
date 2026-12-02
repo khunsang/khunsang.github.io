@@ -1,0 +1,7 @@
+---
+title: "CV"
+---
+
+::: {.page-placeholder}
+An academic CV and downloadable PDF will be added once the current CV is available.
+:::

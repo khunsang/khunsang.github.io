@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - software.qmd
+    - cv.qmd
+    - contact.qmd
+    - personal.qmd
+
+website:
+  title: "Khun Sang Phukon"
+  site-url: https://khunsang.github.io
+  description: "Academic research, scientific software, and computational portfolio of Khun Sang Phukon."
+  navbar:
+    background: light
+    collapse-below: lg
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: software.qmd
+        text: Software
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+      - href: personal.qmd
+        text: Personal
+  page-footer:
+    left: "© 2026 Khun Sang Phukon"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    lang: en
+    toc: false
+    anchor-sections: true

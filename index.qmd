@@ -1,0 +1,66 @@
+---
+pagetitle: "Khun Sang Phukon"
+page-layout: full
+format:
+  html:
+    link-external-newwindow: true
+---
+
+
+::: {.home}
+
+
+::: {.hero}
+
+::: {.hero-copy}
+
+Hello world!
+
+I am a researcher in gravitational-wave science, currently affiliated with the [Institute for Gravitational Wave Astronomy](https://www.birmingham.ac.uk/research/centres-institutes/gravitational-wave-astronomy) at the University of Birmingham, UK, as an Honorary Research Fellow. 
+Since 2017, I have been a member of the [LIGO-Virgo-KAGRA Collaboration](https://www.ligo.caltech.edu/page/ligo-scientific-collaboration), a large international scientific collaboration dedicated to advancing gravitational-wave science using the [LIGO](https://www.ligo.caltech.edu/page/ligo-gw-interferometer), [Virgo](https://www.virgo-gw.eu/science/detector/) and [KAGRA](https://gwcenter.icrr.u-tokyo.ac.jp/en/) observatories.
+
+My research broadly focuses on understanding the Universe through observations of  gravitational waves from compact binary systems comprising black holes and neutron stars. 
+My work involves numerical modelling of gravitational-wave signals to explore new physical effects as well as the development of data analysis methods and research software to discover and characterize compact binary systems from gravitational-wave observatories' data. 
+
+Previously, I held postdoctoral researcher positions at the University of Birmingham and at the [National Institute for Subatomic Physics (Nikhef)](https://www.nikhef.nl/en/) and [Institute for High Energy Physics, University of Amsterdam](https://iop.uva.nl/ihef), the Netherlands. During my time in the Netherlands, I was also affiliated with the [Institute for Gravitational and Subatomic Physics (GRASP), Utrecht University](https://www.uu.nl/en/research/institute-for-gravitational-and-subatomic-physics). Prior to that, I completed my PhD at the [Department of Physics, Indian Institute of Technology Kanpur](https://www.iitk.ac.in/phy/), under the supervision of [Prof. Pankaj Jain](https://www.iitk.ac.in/pankaj-jain) and [Prof. Sukanta Bose](https://physics.wsu.edu/overview-research/astronomy-and-astrophysics/wsu-profile/sukanta/). 
+
+<!--
+::: {.hero-links}
+
+[Explore research](research.qmd){.btn .btn-primary}
+[Publications](publications.qmd){.btn .btn-primary}
+[CV](cv.qmd){.btn .btn-primary}
+
+:::
+-->
+
+::: {.professional-profiles role="region" aria-label="Professional profiles"}
+
+## Links {.profile-label .unlisted .unnumbered}
+
+::: {.hero-links}
+- [GitHub](https://github.com/khunsang/){.btn .btn-primary}
+- [LIGO GitLab](https://git.ligo.org/khun.phukon/){.btn .btn-primary}
+- [Google Scholar](https://scholar.google.com/citations?user=SERxE4QAAAAJ&hl=en){.btn .btn-primary}
+- [ORCID](https://orcid.org/0000-0003-1561-0760){.btn .btn-primary}
+- [INSPIRE](https://inspirehep.net/authors/1633525?ui-citation-summary=true){.btn .btn-primary}
+- [LinkedIn](https://www.linkedin.com/in/khun-sang-phukon/){.btn .btn-primary}
+:::
+:::
+
+
+
+:::
+
+
+
+::: {.hero-portrait}
+
+![](assets/images/khun-sang-phukon.jpg){.portrait-photo fig-alt="Professional portrait of Khun Sang Phukon" loading="eager"}
+
+:::
+
+
+:::
+
+:::

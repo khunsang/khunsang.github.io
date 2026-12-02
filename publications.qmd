@@ -1,0 +1,123 @@
+---
+title: "Publications"
+description: "This publication record includes short-author articles and selected LIGO–Virgo–KAGRA (LVK) collaboration papers to which I have contributed. In LVK Collaboration publications, my name appears as **K. S. Phukon**."
+toc: true
+toc-title: "On this page"
+toc-depth: 2
+format:
+  html:
+    link-external-newwindow: true
+---
+
+
+## Short-author publications
+
+::: {.publication-list}
+
+1.  W. Guo *et al.* (including **K. S. Phukon**), “A hybrid log-likelihood-ratio statistic for single-detector SPIIR gravitational-wave searches”, [arXiv](https://arxiv.org/abs/2611.19918), [INSPIRE](https://inspirehep.net/literature/3229973), [SciX](https://scixplorer.org/abs/arXiv:2611.19918/abstract).
+
+2.  N. Jamsin, M. Pillas, M. Ristić, *et al.* (including **K. S. Phukon**), “Can we constrain the binary neutron star merger time from kilonova light curves?”, [arXiv](https://arxiv.org/abs/2610.28775), [INSPIRE](https://inspirehep.net/literature/3217297), [SciX](https://scixplorer.org/abs/arXiv:2610.28775/abstract).
+
+3.  A. Singh, N. K. Johnson-McDaniel, A. Gupta and **K. S. Phukon**, “Tracing the evolution of eccentric precessing binary black holes: a hybrid approach”, [Physical Review D (2026)](https://doi.org/10.1103/qlzw-j3yx), [arXiv](https://arxiv.org/abs/2505.07238), [INSPIRE](https://inspirehep.net/literature/2920305), [SciX](https://scixplorer.org/abs/2026PhRvD.114j4012S/abstract).
+
+4.  **K. S. Phukon**, G. Baltus, S. Caudill, S. Clesse, A. Depasse, M. Fays, H. Fong, S. J. Kapadia, R. Magee and A. J. Tanasijczuk, “Search for subsolar primordial black holes in low mass-ratio binaries with LIGO-Virgo O2 data and implications for the primordial black hole dark matter fraction”, [Physical Review D (2026)](https://doi.org/10.1103/cpjc-qvwl), [arXiv](https://arxiv.org/abs/2105.11449), [INSPIRE](https://inspirehep.net/literature/1864826), [SciX](https://scixplorer.org/abs/10.1103/cpjc-qvwl/abstract).
+
+5.  **K. S. Phukon**, P. Schmidt, G. Morras and G. Pratten, “Detection of GW200105 with a targeted eccentric search”, [Physical Review D (2026)](https://doi.org/10.1103/cmtb-5q4b), [arXiv](https://arxiv.org/abs/2512.10803), [INSPIRE](https://inspirehep.net/literature/3092187), [SciX](https://scixplorer.org/abs/10.1103/cmtb-5q4b/abstract).
+
+6.  S. Mukherjee, S. Datta, S. Bose and **K. S. Phukon**, “Tidal heating effects in binary black hole mergers”, [Physical Review D (2026)](https://doi.org/10.1103/wydq-hzvb), [arXiv](https://arxiv.org/abs/2506.22363), [INSPIRE](https://inspirehep.net/literature/2939493), [SciX](https://scixplorer.org/abs/10.1103/wydq-hzvb/abstract).
+
+7.  R. Essick, *et al.* (including **K. S. Phukon**), “Compact Binary Coalescence Sensitivity Estimates with Injection Campaigns during the LIGO-Virgo-KAGRA Collaborations’ Fourth Observing Run”, [Physical Review D (2025)](https://doi.org/10.1103/44x3-hv3y), [arXiv](https://arxiv.org/abs/2508.10638), [INSPIRE](https://inspirehep.net/literature/2960543), [SciX](https://scixplorer.org/abs/10.1103/44x3-hv3y/abstract).
+
+8.  **K. S. Phukon**, N. K. Johnson-McDaniel, A. Singh and A. Gupta, “Evolution of precessing binary black holes on eccentric orbits using orbit-averaged evolution equations”, [Physical Review D (2025)](https://doi.org/10.1103/2yxp-pcbw), [arXiv](https://arxiv.org/abs/2504.20543), [INSPIRE](https://inspirehep.net/literature/2916593), [SciX](https://scixplorer.org/abs/10.1103/2yxp-pcbw/abstract).
+
+9.  **K. S. Phukon**, P. Schmidt and G. Pratten, “Geometric template bank for the detection of spinning low-mass compact binaries with moderate orbital eccentricity”, [Physical Review D (2025)](https://doi.org/10.1103/PhysRevD.111.043040), [arXiv](https://arxiv.org/abs/2412.06433), [INSPIRE](https://inspirehep.net/literature/2857383), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.111.043040/abstract).
+
+10. S. Mukherjee, **K. S. Phukon**, S. Datta and S. Bose, “Phenomenological gravitational waveform model of binary black holes incorporating horizon fluxes”, [Physical Review D (2024)](https://doi.org/10.1103/PhysRevD.110.124027), [arXiv](https://arxiv.org/abs/2311.17554), [INSPIRE](https://inspirehep.net/literature/2727921), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.110.124027/abstract).
+
+11. S. Kulkarni, N. K. Johnson-McDaniel, **K. S. Phukon**, N. V. Krishnendu and A. Gupta, “Inferring spin tilts of binary black holes at formation with plus-era gravitational wave detectors”, [Physical Review D (2024)](https://doi.org/10.1103/PhysRevD.109.043002), [arXiv](https://arxiv.org/abs/2308.05098), [INSPIRE](https://inspirehep.net/literature/2686680), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.109.043002/abstract).
+
+12. G. Morras *et al.* (including **K. S. Phukon**), “Analysis of a subsolar-mass black hole trigger from the second observing run of Advanced LIGO”, [Physics of the Dark Universe (2023)](https://doi.org/10.1016/j.dark.2023.101285), [arXiv](https://arxiv.org/abs/2301.11619), [INSPIRE](https://inspirehep.net/literature/2627216), [SciX](https://scixplorer.org/abs/10.1016/j.dark.2023.101285/abstract).
+
+13. N. K. Johnson-McDaniel, **K. S. Phukon**, N. V. Krishnendu and A. Gupta, “Distinguishing binary black hole precessional morphologies with gravitational wave observations”, [Physical Review D (2023)](https://doi.org/10.1103/PhysRevD.108.103003), [arXiv](https://arxiv.org/abs/2301.10125), [INSPIRE](https://inspirehep.net/literature/2626059), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.108.103003/abstract).
+
+14. G. Kashyap, N. K. Singh, **K. S. Phukon**, S. Caudill and P. Jain, “Dipole anisotropy in gravitational wave source distribution”, [Journal of Cosmology and Astroparticle Physics (2023)](https://doi.org/10.1088/1475-7516/2023/06/042), [arXiv](https://arxiv.org/abs/2204.07472), [INSPIRE](https://inspirehep.net/literature/2067875), [SciX](https://scixplorer.org/abs/10.1088/1475-7516/2023/06/042/abstract).
+
+15. S. Mukherjee, S. Datta, S. Tiwari, **K. S. Phukon** and S. Bose, “Towards establishing the presence or absence of horizons in coalescing binaries of compact objects by using their gravitational wave signals”, [Physical Review D (2022)](https://doi.org/10.1103/PhysRevD.106.104032), [arXiv](https://arxiv.org/abs/2202.08661), [INSPIRE](https://inspirehep.net/literature/2034327), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.106.104032/abstract).
+
+16. S. Datta and **K. S. Phukon**, “Imprint of black hole area quantization and Hawking radiation on inspiraling binary”, [Physical Review D (2021)](https://doi.org/10.1103/PhysRevD.104.124062), [arXiv](https://arxiv.org/abs/2105.11140), [INSPIRE](https://inspirehep.net/literature/1864799), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.104.124062/abstract).
+
+17. S. Datta, **K. S. Phukon** and S. Bose, “Recognizing black holes in gravitational-wave observations: Challenges in telling apart impostors in mass-gap binaries”, [Physical Review D (2021)](https://doi.org/10.1103/PhysRevD.104.084006), [arXiv](https://arxiv.org/abs/2004.05974), [INSPIRE](https://inspirehep.net/literature/1790975), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.104.084006/abstract).
+
+18. I. Romero-Shaw *et al.* (including **K. S. Phukon**), “Bayesian inference for compact binary coalescences with bilby: validation and application to the first LIGO–Virgo gravitational-wave transient catalogue”, [Monthly Notices of the Royal Astronomical Society (2020)](https://doi.org/10.1093/mnras/staa2850), [arXiv](https://arxiv.org/abs/2006.00714), [INSPIRE](https://inspirehep.net/literature/1798766), [SciX](https://scixplorer.org/abs/10.1093/mnras/staa2850/abstract).
+
+19. **K. S. Phukon**, A. Gupta, S. Bose and P. Jain, “Effect of orbital eccentricity on the dynamics of precessing compact binaries”, [Physical Review D (2019)](https://doi.org/10.1103/PhysRevD.100.124008), [arXiv](https://arxiv.org/abs/1904.03985), [INSPIRE](https://inspirehep.net/literature/1728735), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.100.124008/abstract).
+
+20. K. Chakravarti, S. Chakraborty, **K. S. Phukon**, S. Bose and S. SenGupta, “Constraining extra-spatial dimensions with observations of GW170817”, [Classical and Quantum Gravity (2020)](https://doi.org/10.1088/1361-6382/ab8355), [arXiv](https://arxiv.org/abs/1903.10159), [INSPIRE](https://inspirehep.net/literature/1726523), [SciX](https://scixplorer.org/abs/10.1088/1361-6382/ab8355/abstract).
+
+21. P. Jain, **K. S. Phukon**, A. Gupta, and S. Bose, “Statistical study of spin dynamics in precessing binary black holes in eccentric orbits”, **Conference proceeding**, [The Multi-Messenger Astronomy (2019)](https://elibrary.ru/doi_resolution.asp?doi=10.26119%2FSAO.2019.1.35514), [INSPIRE](https://inspirehep.net/literature/1752052), [SciX](https://scixplorer.org/abs/10.26119/SAO.2019.1.35514/abstract).
+
+22. S. Kulkarni, **K. S. Phukon**, A. Reza, S. Bose, A. Dasgupta, D. Krishnaswamy and A. S. Sengupta, “Random projections in gravitational wave searches of compact binaries”, [Physical Review D (Rapid Communication) (2019)](https://doi.org/10.1103/PhysRevD.99.101503), [arXiv](https://arxiv.org/abs/1801.04506), [INSPIRE](https://inspirehep.net/literature/1648118), [SciX](https://scixplorer.org/abs/10.1103/PhysRevD.99.101503/abstract).
+
+23. H. M. Lee *et al.* (including **K. S. Phukon**), “Gravitational wave astrophysics, data analysis and multimessenger astronomy”, **Invited review**, [Science China Physics, Mechanics & Astronomy (2015)](https://doi.org/10.1007/s11433-015-5740-1), [arXiv](https://arxiv.org/abs/1602.05573), [INSPIRE](https://inspirehep.net/literature/1408649), [SciX](https://scixplorer.org/abs/10.1007/s11433-015-5740-1/abstract).
+
+:::
+
+## Selected LVK Collaboration publications
+
+These selected collaboration papers include contributions to gravitational-wave searches, parameter estimation, detector sensitivity studies, and analysis review.
+
+::: {.publication-list}
+
+#### Gravitational-wave transient catalog
+
+I have contributed to the production of the Gravitational-Wave Transient Catalogues (GWTCs) in several capacities. During the third (O3) and fourth (O4) observing runs of the LIGO and Virgo detectors, I was actively involved in gravitational-wave searches using the PyCBC pipeline, encompassing both low-latency (online) and offline analyses. As a member of the team responsible for maintaining PyCBC’s online operations, I helped ensure the reliable and continuous execution of real-time gravitational-wave searches. I also conducted large-scale offline analyses of numerous data segments spanning several months of observational data, contributing to the detection of multiple gravitational-wave signals from binary black hole mergers of GWTCs. These collaborative effors gave following papers:
+
+1. A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\], "GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog", [arXiv](https://arxiv.org/abs/2605.27225), [INSPIRE](https://inspirehep.net/literature/3160310), [SciX](https://scixplorer.org/abs/2026arXiv260527225T/abstract).
+
+2.  A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\], “GWTC-4.0: Updating the Gravitational-Wave Transient Catalog with Observations from the First Part of the Fourth LIGO-Virgo-KAGRA Observing Run,” [Astrophysical Journal Letters (2026)](https://doi.org/10.48550/arXiv.2508.18082), [arXiv](https://arxiv.org/abs/2508.18082), [INSPIRE](https://inspirehep.net/literature/2963698), [SciX](https://scixplorer.org/abs/2026ApJ..1004L..22A/abstract). 
+
+3.  R. Abbott *et al.* \[LIGO–Virgo–KAGRA\], “GWTC-3: Compact Binary Coalescences Observed by LIGO and Virgo during the Second Part of the Third Observing Run,” [Physical Review X (2023)](https://doi.org/10.1103/PhysRevX.13.041039), [arXiv](https://arxiv.org/abs/2111.03606), [INSPIRE](https://inspirehep.net/literature/1961691), [SciX](https://scixplorer.org/abs/2023PhRvX..13d1039A/abstract).
+
+4.  R. Abbott *et al.* \[LIGO–Virgo\], “GWTC-2.1: Deep extended catalog of compact binary coalescences observed by LIGO and Virgo during the first half of the third observing run,” [Physical Review D (2024)](https://doi.org/10.1103/PhysRevD.109.022001), [arXiv](https://arxiv.org/abs/2108.01045), [INSPIRE](https://inspirehep.net/literature/1897574), [SciX](https://scixplorer.org/abs/2024PhRvD.109b2001A/abstract).
+
+5. R. Abbott *et al.* \[LIGO-Virgo\], “GWTC-2: Compact Binary Coalescences Observed by LIGO and Virgo During the First Half of the Third Observing Run,” [Physical Review X (2021)](https://doi.org/10.1103/PhysRevX.11.021053), [arXiv](https://arxiv.org/abs/2010.14527), [INSPIRE](https://inspirehep.net/literature/1826648), [SciX](https://scixplorer.org/abs/2021PhRvX..11b1053A/abstract). 
+
+
+#### Sub-solar mass object
+
+I am deeply involved in the quest to discover gravitational waves from binaries containing at least one sub-solar mass (SSM) object from LIGO-Virgo data. In the fourth observing run (O4) of the LIGO-Virgo detectors, I am serving a Project lead and Technichal Review lead for the scientific publications, resulting from SSM object searches.  During O3 observation of LIGO-Virgo detector, I led data analysis using the PyCBC pipeline -- analyzing nearly four months of detector data and supported colleagues in analysis. The SSM related publications are:
+
+6. A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\],  "Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run", [arXiv](https://arxiv.org/abs/2610.20276), [INSPIRE](https://inspirehep.net/literature/3215238), [SciX](https://scixplorer.org/abs/2026arXiv261020276T/abstract).
+
+7. A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\],  "Searches for Binary Mergers with Sub-solar Mass Components in Data from the First Part of LIGO--Virgo--KAGRA's Fourth Observing Run", [arXiv](https://arxiv.org/abs/2605.05444), [INSPIRE](https://inspirehep.net/literature/3152831), [SciX](https://scixplorer.org/abs/2026arXiv260505444T/abstract). 
+
+8. A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\],  "Search for planetary-mass ultracompact binaries using data from the first part of the LIGO--Virgo--KAGRA fourth observing run" , [Physical Review D (2026)](https://doi.org/10.1103/s551-7pch), [arXiv](https://arxiv.org/abs/2511.19911), [INSPIRE](https://inspirehep.net/literature/3086383), [SciX](https://scixplorer.org/abs/2026PhRvD.114b2005A/abstract).
+
+9. R. Abbott *et al.* \[LIGO–Virgo–KAGRA\], “Search for subsolar-mass black hole binaries in the second part of Advanced LIGO’s and Advanced Virgo’s third observing run,” [Monthly Notices of the Royal Astronomical Society (2023)](https://doi.org/10.1093/mnras/stad3120), [arXiv](https://arxiv.org/abs/2212.01477), [INSPIRE](https://inspirehep.net/literature/2610684), [SciX](https://scixplorer.org/abs/2023MNRAS.526.6234L/abstract). 
+
+10. R. Abbott *et al.* \[LIGO–Virgo–KAGRA\], “Search for Subsolar-Mass Binaries in the First Half of Advanced LIGO’s and Advanced Virgo’s Third Observing Run,” [Physical Review Letters (2022)](https://doi.org/10.1103/PhysRevLett.129.061104), [arXiv](https://arxiv.org/abs/2109.12197), [INSPIRE](https://inspirehep.net/literature/1929315), [SciX](https://scixplorer.org/abs/2022PhRvL.129f1104A/abstract).
+
+#### Intermediate mass black hole
+
+I served as the reviewer of statistical significance estimation of detection of the massive black hole binary signal [GW190521](https://ligo.org/detections/gw190521/). This amazing discovery was presented in the following paper:
+
+11. R. Abbott *et al.* \[LIGO–Virgo\], “GW190521: A Binary Black Hole Merger with a Total Mass of $150  M_{\odot}$,” [Physical Review Letters (2020)](https://doi.org/10.1103/PhysRevLett.125.101102), [arXiv](https://arxiv.org/abs/2009.01075), [INSPIRE](https://inspirehep.net/literature/1814639), [SciX](https://scixplorer.org/abs/10.1103/PhysRevLett.125.101102/abstract).
+
+GW190521 provided the first direct evidence of formation of intermediate mass black hole (IMBH). LVK performed a dedicated search to detect binaries with IMBH components in the O3 data of LIGO-Virgo detectors. I helped this analysis by reviewing the template bank used in the PyCBC pipeline's analyis and data products. 
+
+12. R. Abbott *et al.* \[LIGO–Virgo–KAGRA\], “Search for intermediate mass black hole binaries in the third observing run of Advanced LIGO and Advanced Virgo,” [Astronomy and Astrophysics (2022)](https://doi.org/10.1051/0004-6361/202141452), [arXiv](https://arxiv.org/abs/2105.15120), [INSPIRE](https://inspirehep.net/literature/1866180), [SciX](https://scixplorer.org/abs/2022A%26A...659A..84A/abstract).
+
+
+#### Gravitational wave lensing
+
+Gravitationally lensed gravitational wave signals can unfold many mystries of the universe. I contributed to the search of gravitational wave lensing signatures by the LIGO-Virgo-KAGRA collaboration by reviewing the PyCBC pipeline and results produced from the first part of the O4 observation.
+
+13. A. G. Abac *et al.* \[LIGO–Virgo–KAGRA\], "GWTC-4.0: Searches for Gravitational-wave Lensing Signatures", [Astrophysical Journal (2026)](https://doi.org/10.3847/1538-4357/ae9744), [arXiv](https://arxiv.org/abs/2512.16347), [INSPIRE](https://inspirehep.net/literature/3094005), [SciX](https://scixplorer.org/abs/2026ApJ..1011..240A/abstract). 
+
+#### Binary Neutron Star 
+
+My first publication as a member of the LIGO–Virgo (LV) Collaboration was associated with GW170817, the first observed binary neutron star merger. I contributed to this study by reviewing numerical relativity waveforms modelling gravitational-wave emission during the post-merger phase of binary neutron star mergers. These waveforms were used in the search for gravitational waves from the remnant of GW170817, presented in the following publication:
+
+14.  B. P. Abbott *et al.* \[LIGO-Virgo\], “Search for Post-merger Gravitational Waves from the Remnant of the Binary Neutron Star Merger GW170817”, [Astrophysical Journal Letters (2017)](https://doi.org/10.3847/2041-8213/aa9a35), [arXiv](https://arxiv.org/abs/1710.09320), [INSPIRE](https://inspirehep.net/literature/1642341), [SciX](https://arxiv.org/abs/1710.09320).
+
+:::

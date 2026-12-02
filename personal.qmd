@@ -1,0 +1,7 @@
+---
+title: "About me"
+---
+
+::: {.page-placeholder}
+Personal interests and activities beyond research will appear here.
+:::
